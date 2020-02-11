@@ -12,7 +12,7 @@ Here are some brief instructions for running HammerBlade simulations on [Gorgonz
        source /opt/Xilinx/Vivado/2019.1/settings64.sh
 
    Or, you can add these lines to your [.bash_profile][profile] or similar.
-3. Go to `/data/hb`, where we currently have the HammerBlade tools set up.
+3. Go to `/data/hb`, where I'm trying to keep all the infrastructure centralized.
 4. Go into `bsg_bladerunner` therein, which is the main chunk of HammerBlade infrastructure known as [Bladerunner][bladerunner].
 5. Go into `baseline`, which is the directory is the repository of examples known as [Baseline][]. Or you can clone your own copy of this repository to avoid conflicting with other people—just give it a unique name.
 6. To build an example, change directory to `examples/conv1d` (or some other directory under `examples` there).
