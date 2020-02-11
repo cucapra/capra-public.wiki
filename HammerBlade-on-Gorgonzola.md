@@ -13,8 +13,10 @@ Here are some brief instructions for running HammerBlade simulations on [Gorgonz
 
    Or, you can add these lines to your [.bash_profile][profile] or similar.
 3. Go to `/data/hb`, where we currently have the HammerBlade tools set up.
-4. To build an example, change directory to `bsg_bladerunner/baseline/examples/conv1d` (or some other example under `examples` there). This directory is the repository of examples known as [Baseline][].
-5. Then type `make default` to build and run a simulation. You can also type `make help` to see what other `make` targets are available.
+4. Go into `bsg_bladerunner` therein, which is the main chunk of HammerBlade infrastructure known as [Bladerunner][bladerunner].
+5. Go into `baseline`, which is the directory is the repository of examples known as [Baseline][]. Or you can clone your own copy of this repository to avoid conflicting with other people—just give it a unique name.
+6. To build an example, change directory to `examples/conv1d` (or some other directory under `examples` there).
+7. Then type `make default` to build and run a simulation. You can also type `make help` to see what other `make` targets are available.
 
 If you ever get an error like this:
 
@@ -29,3 +31,4 @@ That's telling you that the GCC version we got from CentOS is too old. I install
 [gorgonzola]: https://capra.cs.cornell.edu/private/gorgonzola.html
 [profile]: https://superuser.com/questions/678113/how-to-add-a-line-to-bash-profile
 [baseline]: https://github.com/bespoke-silicon-group/baseline
+[bladerunner]: https://github.com/bespoke-silicon-group/bsg_bladerunner
