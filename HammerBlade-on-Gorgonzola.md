@@ -1,0 +1,21 @@
+Here are some brief instructions for running HammerBlade simulations on [Gorgonzola][].
+
+1. Connect to [Gorgonzola][] via SSH.
+2. Run these commands from the [Gorgonzola][] page to set up the Xilinx and Synopsys tools:
+
+       export VCS_HOME=/opt/synopsys/packages/vcs-mx/O-2018.09-SP2
+       export PATH=$PATH:/opt/synopsys/packages/vcs-mx/O-2018.09-SP2/bin
+       export SNPSLMD_LICENSE_FILE=27000@flex.ece.cornell.edu
+
+   And then:
+
+       source /opt/Xilinx/Vivado/2019.1/settings64.sh
+
+   Or, you can add these lines to your [.bash_profile][profile] or similar.
+3. Go to `/data/hb`, where we currently have the HammerBlade tools set up.
+4. To build an example, change directory to `bsg_bladerunner/baseline/examples/conv1d` (or some other example under `examples` there). This is the [baseline][] repository of examples.
+5. Then type `make` to build and run a simulation. You can also type `make help` to see what other `make` targets are available.
+
+[gorgonzola]: https://capra.cs.cornell.edu/private/gorgonzola.html
+[profile]: https://superuser.com/questions/678113/how-to-add-a-line-to-bash-profile
+[baseline]: https://github.com/bespoke-silicon-group/baseline
