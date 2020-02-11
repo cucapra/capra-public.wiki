@@ -16,6 +16,16 @@ Here are some brief instructions for running HammerBlade simulations on [Gorgonz
 4. To build an example, change directory to `bsg_bladerunner/baseline/examples/conv1d` (or some other example under `examples` there). This is the [baseline][] repository of examples.
 5. Then type `make` to build and run a simulation. You can also type `make help` to see what other `make` targets are available.
 
+If you ever get an error like this:
+
+    cc1plus: error: unrecognized command line option ‘-std=c++11’
+
+That's telling you that the GCC version we got from CentOS is too old. I installed a newer version but it's annoying to use; you have to do something like this:
+
+    scl enable devtoolset-8 -- make
+
+(You can type any command after the `--`, including `bash` or whatever if you want an interactive shell with the newer version of GCC available.)
+
 [gorgonzola]: https://capra.cs.cornell.edu/private/gorgonzola.html
 [profile]: https://superuser.com/questions/678113/how-to-add-a-line-to-bash-profile
 [baseline]: https://github.com/bespoke-silicon-group/baseline
