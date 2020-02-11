@@ -13,7 +13,7 @@ Here are some brief instructions for running HammerBlade simulations on [Gorgonz
 
    Or, you can add these lines to your [.bash_profile][profile] or similar.
 3. Go to `/data/hb`, where we currently have the HammerBlade tools set up.
-4. To build an example, change directory to `bsg_bladerunner/baseline/examples/conv1d` (or some other example under `examples` there). This is the [baseline][] repository of examples.
+4. To build an example, change directory to `bsg_bladerunner/baseline/examples/conv1d` (or some other example under `examples` there). This directory is the repository of examples known as [Baseline][].
 5. Then type `make` to build and run a simulation. You can also type `make help` to see what other `make` targets are available.
 
 If you ever get an error like this:
