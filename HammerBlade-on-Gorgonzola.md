@@ -55,3 +55,7 @@ Then you can open a pull request in the [hb-pytorch][] repository.
 
 [pytorch]: https://pytorch.org
 [hb-pytorch]: https://github.com/cornell-brg/hb-pytorch
+
+To set up for *emulation* development (the first step), follow [these instructions in the hb-pytorch README](https://github.com/cornell-brg/hb-pytorch#how-to-build-pytorch-with-emulation-layer).
+
+To try out your changes in *cosimulation* (the second step), use Gorgonzola. The setup is at `/data/hb/bsg_bladerunner/hb-pytorch` on Gorgonzola.
