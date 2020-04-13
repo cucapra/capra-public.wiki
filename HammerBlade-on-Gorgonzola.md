@@ -28,7 +28,7 @@ That's telling you that the GCC version we got from CentOS is too old. I install
 
     scl enable devtoolset-8 -- make
 
-(You can type any command after the `--`, including `bash` or whatever if you want an interactive shell with the newer version of GCC available.)
+…where `make` is whatever command you want to run. Or, to avoid typing this whole thing every time, you can use `source /opt/rh/devtoolset-8/enable` to enable the toolset for your shell session.
 
 [gorgonzola]: https://capra.cs.cornell.edu/private/gorgonzola.html
 [profile]: https://superuser.com/questions/678113/how-to-add-a-line-to-bash-profile
@@ -59,5 +59,7 @@ Then you can open a pull request in the [hb-pytorch][] repository.
 To set up for *emulation* development (the first step), follow [these instructions in the hb-pytorch README](https://github.com/cornell-brg/hb-pytorch#how-to-build-pytorch-with-emulation-layer).
 You can either do this on your own laptop or on Gorgonzola.
 If you use Gorgonzola, create yourself a directory under `/data/hb` to do your work and clone the [hb-pytorch][] repository in there (instead of using your home directory).
+
+When building PyTorch on Gorgonzola (the `python setup.py develop` step), it might complain that your version of GCC is too old. If so, see the instructions above (at the bottom of the previous section) about enabling `devtoolset-8`.
 
 To try out your changes in *cosimulation* (the second step), use Gorgonzola. The setup is at `/data/hb/bsg_bladerunner/hb-pytorch` on Gorgonzola.
